@@ -13,21 +13,26 @@ socials:
     icon: "fab fa-github"
 
 links:
-  - title: "wu138di blog"
-    href: "https://blog.wu138di.me"
-    icon: "/images/icons/kinisaki.jpg"
-    icon_type: "image"
-    description: "My blog，✨いつも元気だったよ！"
-    
-  - title: "wu138di课表查询系统（试运营）"
-    href: "https://kebiao.wu138di.me"
-    icon: "/images/icons/kec.png"
-    description: "课表查询，助力每个大学生不在迟到！"
+    - title: "wu138di blog"
+      href: "https://blog.wu138di.me"
+      icon: "/images/icons/kinisaki.jpg"
+      icon_type: "image"
+      description: "My blog，✨いつも元気だったよ！"
 
-  - title: "wu138di分享资源站（beta）"
-    href: "https://ziyuan.wu138di.dev"
-    icon: "/images/icons/gal.png"
-    description: "wu138di资源站，不定期分享资源！（Beta v1.0）"
+    - title: "wu138di课表查询系统（试运营）"
+      href: "https://kebiao.wu138di.me"
+      icon: "/images/icons/kec.png"
+      description: "课表查询，助力每个大学生不在迟到！"
+
+    - title: "wu138di分享资源站（dev）"
+      href: ""
+      icon: "/images/icons/gal.png"
+      description: "资源在手，天下我有"
+
+    - title: "无名小将 计算器（teem）"
+      href: "https://calculator.wu138di.me/"
+      icon: "/images/icons/logo.svg"
+      description: "遇见即使缘，望伴君一生欢乐！"
 ---
 
 hideInstructions: true

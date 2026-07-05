@@ -36,7 +36,12 @@ params:
     - title: "wu138di分享资源站（dev）"
       href: ""
       icon: "/images/icons/gal.png"
-      description: "开发中"
+      description: "资源在手，天下我有"
+
+    - title: "无名小将 计算器（teem）"
+      href: "https://calculator.wu138di.me/"
+      icon: "/images/icons/logo.svg"
+      description: "遇见即使缘，望伴君一生欢乐！"
 
   socials:
     - url: "https://t.me/wu138dihack"
