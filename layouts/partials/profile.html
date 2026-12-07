@@ -1,16 +1,24 @@
-<section class="intro glass" aria-labelledby="intro-title">
-  <div class="intro-copy">
-    <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span>WU138DI / HOME</p>
-    <h1 id="intro-title">{{ .Params.name }}<span class="word-dot" aria-hidden="true">.</span></h1>
-    <p class="intro-line">欢迎来到我的小站。</p>
-    <p class="intro-description">{{ .Params.description }}</p>
-    <ul class="social-links" aria-label="社交链接">
-      {{ range .Params.socials }}
-        {{ $label := index (dict "fab fa-telegram" "Telegram" "fab fa-discord" "Discord" "fab fa-github" "GitHub") .icon }}
-        <li><a class="jelly-control" href="{{ .url }}" target="_blank" rel="noopener noreferrer">
-          {{ with $label }}{{ . }}{{ else }}社交主页{{ end }} <span aria-hidden="true">↗</span>
-        </a></li>
-      {{ end }}
-    </ul>
+{{/* layouts/partials/profile.html */}}
+<div class="flex flex-col items-center mb-8">
+  {{ with .Params.profileImage }}
+    {{/* strip leading "/" if present, otherwise leave as-is */}}
+    {{ $img := replaceRE "^/" "" . }}
+    <div class="profile-pic-container relative mb-4">
+      <img src="{{ $img }}"
+           alt="{{ $.Params.name }}"
+           class="profile-pic">
+      <div class="profile-pic-mask"></div>
+    </div>
+  {{ end }}
+  <h1 class="text-3xl font-bold mb-2 text-center" style="color: var(--text-color)">
+    {{ .Params.name }}
+  </h1>
+  <p class="text-center opacity-80 mb-6">{{ .Params.description }}</p>
+  <div class="flex flex-wrap justify-center gap-4 mb-8 social-icons">
+    {{ range .Params.socials }}
+    <a href="{{ .url }}" class="text-xl" target="_blank" rel="noopenerener">
+      <i class="{{ .icon }} icon"></i>
+    </a>
+    {{ end }}
   </div>
-</section>
+</div>

@@ -3,12 +3,11 @@ title: "WU138DI导航站"
 # Profile settings
 profileImage: "images/icons/kinisaki.jpg"
 name: "wu138di"
-description: "Developer · Python · C/C++ · Full Stack Engineer"
+description: "Developer | Python | C/C++| Full Stack Engineer"
 featured:
   title: "ANA Pay"
   href: "https://ana.wu138di.com/"
   description: "日元余额代充"
-  host: "ana.wu138di.com"
 socials:
   - url: "https://t.me/wu138dihack"
     icon: "fab fa-telegram"
@@ -27,7 +26,7 @@ links:
     - title: "wu138di课表查询系统（试运营）"
       href: "https://kebiao.wu138di.me"
       icon: "/images/icons/kec.png"
-      description: "课表查询，助力每个大学生准时上课。"
+      description: "课表查询，助力每个大学生不在迟到！"
 
     - title: "wu138di分享资源站（dev）"
       href: ""
