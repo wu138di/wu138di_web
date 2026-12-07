@@ -166,52 +166,110 @@ footer a {
 footer a:hover {
   color: rgba(255, 220, 230, 1);
 }
-/* The ANA entry is the only card with a separate accent. */
-.link-card.link-card--ana {
+/* Keep the original columns, typography scale and wallpaper; give the links readable jelly surfaces. */
+.home-profile h1 {
+  color: #fff8ff;
+  text-shadow: 0 2px 2px #281b3cdb, 0 1px 12px #23162fce;
+}
+.home-profile > p {
+  max-width: 100%;
+  padding: .25rem .66rem;
+  color: #fff0fa;
+  opacity: 1;
+  border: 1px solid #f2d3ee45;
+  border-radius: 13px;
+  background: #302340da;
+  text-shadow: 0 1px 2px #251733;
+}
+.home-profile .social-icons .icon {
+  color: #fff2fc;
+  text-shadow: 0 1px 3px #1b132a, 0 0 9px #241530;
+}
+.homepage-links .link-card {
+  display: flex;
+  align-items: center;
+  min-height: 74px;
+  padding: 1rem;
+  color: #fff6fd;
+  border-color: #f4caeb80;
+  background: linear-gradient(135deg, #513858db, #2d243ede);
+  box-shadow: inset 0 1px 0 #ffe6fa59, inset 0 -8px 14px #20142e45, 0 5px 15px #20142e45;
+  transform: none;
+  transform-origin: center;
+  transition: transform .43s cubic-bezier(.22,1.42,.41,1), border-color .2s, box-shadow .24s;
+  touch-action: manipulation;
+}
+.homepage-links .link-card > div:first-child {
+  flex: 0 0 40px;
+  border-radius: 10px;
+  background: linear-gradient(145deg,#fff6fbed,#e8d5f3ed);
+  box-shadow: inset 0 1px 0 #fff, 0 2px 7px #200f3940;
+}
+.homepage-links .link-card h3 { color: #fff7ff; font-weight: 760; text-shadow: 0 1px 3px #211629c9; }
+.homepage-links .link-card p { color: #f4e2f7; opacity: 1; }
+.homepage-links .link-card--ana {
+  gap: 12px;
+  border-color: #bfe1ffbf;
+  background: radial-gradient(ellipse at 10% 0%,#597abdb8,transparent 72%), linear-gradient(130deg,#283f6ef3,#4b3a64f0);
+  box-shadow: inset 0 1px 0 #e4efffad, inset 0 -8px 16px #14244051, 0 6px 17px #15224064;
+}
+.homepage-links .link-card--ana h3 { font-size: 1.08rem; line-height: 1.2; }
+.homepage-links .link-card--ana p { margin-top: 2px; color: #e6ecff; }
+.homepage-links .link-card:focus-visible { outline: 2px solid #fff3ff; outline-offset: 3px; }
+@media (hover: hover) and (pointer: fine) {
+  .homepage-links .link-card:hover {
+    transform: translateY(-2px) scale(1.008);
+    border-color: #ffe8fc;
+    box-shadow: inset 0 1px 0 #fff3f9a3, inset 0 -8px 14px #20142e41, 0 8px 20px #25193e67;
+  }
+  .homepage-links .link-card--ana:hover { border-color: #ecf6ff; }
+}
+.homepage-links .link-card:active {
+  transform: translateY(1px) scale(.982,.94);
+  transition: transform .10s ease-out;
+}
+.ana-link-icon {
+  position: relative;
   isolation: isolate;
   overflow: hidden;
-  gap: 12px;
-  min-height: 74px;
-  color: #fff6ff;
-  border-color: #b6d8ffb5;
-  background: radial-gradient(ellipse at 12% 0%, #5976abb3, transparent 78%),
-    linear-gradient(128deg, #293c68ed, #59416deb);
-  box-shadow: inset 0 1px 0 #e4efffab, inset 0 -6px 15px #08153632, 0 4px 14px #080a2240;
-  transition: transform .36s cubic-bezier(.22,1.35,.36,1), border-color .2s;
+  display: grid;
+  place-items: center;
+  flex: 0 0 40px;
+  height: 40px;
+  border-radius: 11px;
+  color: #f5faff;
+  background: linear-gradient(155deg,#5a8ec9,#305997);
+  border: 1px solid #c9e6ffbd;
+  box-shadow: inset 0 1px 2px #ecf7ff8c, inset 0 -4px 8px #153b7260;
 }
-.link-card--ana::after {
+.ana-link-icon svg { position: relative; z-index: 1; }
+.ana-link-icon::after {
   content: "";
   position: absolute;
+  inset: -15% auto -15% -12%;
+  width: 62%;
+  background: linear-gradient(90deg, transparent, #bde6ff9e 40%, #fffdec 50%, #cde9ffa9 60%, transparent);
+  transform: translateX(-120%) skewX(-20deg);
+  opacity: 0;
+  animation: ana-logo-shine 4.4s ease-in-out infinite;
   pointer-events: none;
-  inset: 0;
-  z-index: -1;
-  background: linear-gradient(112deg, transparent 31%, #c7e5ff44 48%, transparent 65%);
-  transform: translateX(-105%);
-  transition: transform .68s ease;
 }
-.link-card.link-card--ana:hover { border-color: #e2edff; }
-.link-card.link-card--ana:active { transform: scale(.98); }
-.link-card.link-card--ana:focus-visible { outline: 2px solid #e2edff; outline-offset: 3px; }
-.link-card--ana:hover::after, .link-card--ana:focus-visible::after { transform: translateX(105%); }
-.ana-link-icon {
-  display: grid; place-items: center; flex: 0 0 40px; height: 40px; border-radius: 11px;
-  color: #e4f0ff; background: linear-gradient(155deg, #5887bd, #315c9b);
-  border: 1px solid #c9e6ffad; box-shadow: inset 0 1px 1px #e6f4ff99;
+@keyframes ana-logo-shine {
+  0%, 51% { transform: translateX(-120%) skewX(-20deg); opacity: 0; }
+  59% { opacity: .9; }
+  75%, 100% { transform: translateX(225%) skewX(-20deg); opacity: 0; }
 }
 .ana-link-copy { min-width: 0; }
-.ana-link-copy h3 { font-size: 1.08rem; font-weight: 760; line-height: 1.2; }
-.ana-link-copy p { margin-top: 2px; color: #dddfff; }
 .ana-link-cta {
   display: inline-flex; align-items: center; gap: 5px; margin-left: auto; white-space: nowrap;
-  padding: 5px 8px; color: #eff3ff; border: 1px solid #d7e3ff52;
-  border-radius: 9px; background: #d9dfff19; font-size: .76rem; font-weight: 650;
+  padding: 6px 8px; color: #f4f7ff; border: 1px solid #dceaff77;
+  border-radius: 9px; background: #d6e3ff22; font-size: .76rem; font-weight: 710;
 }
 @media (max-width: 335px) {
-  .link-card.link-card--ana { gap: 8px; }
+  .homepage-links .link-card--ana { gap: 8px; }
   .ana-link-cta { padding-inline: 6px; font-size: .68rem; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .link-card.link-card--ana, .link-card--ana::after { transition: none; }
-  .link-card.link-card--ana:hover, .link-card.link-card--ana:active { transform: none; }
-  .link-card--ana::after { display: none; }
+  .homepage-links .link-card, .homepage-links .link-card:hover, .homepage-links .link-card:active { transform: none; transition: none; }
+  .ana-link-icon::after { animation: none; display: none; }
 }
