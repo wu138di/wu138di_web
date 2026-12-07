@@ -265,15 +265,22 @@ footer a:hover {
   padding: 6px 8px; color: #f4f7ff; border: 1px solid #dceaff77;
   border-radius: 9px; background: #d6e3ff22; font-size: .76rem; font-weight: 710;
 }
-.home-update-latest {
-  margin: 12px 0 8px;
-  padding: 10px 12px;
-  border: 1px solid #c2dbff70;
-  border-radius: 10px;
-  background: #263454df;
+.home-notice.rounded-lg {
+  background: #2e233bdb !important;
+  color: #ffeaf5;
+  font-size: 1rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
 }
-.home-update-latest h3 { color: #dbeaff; font-weight: 750; }
-.home-update-latest p { margin-top: 3px; color: #fff8fc; }
+.home-notice h2 { color: #fff8fc; }
+.home-update {
+  margin-top: .72rem;
+  padding-top: .63rem;
+  border-top: 1px dashed #ffd4ef78;
+}
+.home-update h3 { margin-bottom: .22rem; color: #fff5fd; font-weight: 750; }
+.home-update p + p { margin-top: .12rem; }
+.home-update strong { color: #ffd2eb; font-weight: 800; }
 @media (max-width: 335px) {
   .homepage-links .link-card--ana { gap: 8px; }
   .ana-link-cta { padding-inline: 6px; font-size: .68rem; }
