@@ -2,9 +2,7 @@
   {{ with .Params.featured }}
     <a id="ana-recharge-link" href="{{ .href }}" class="block link-card link-card--ana p-4 flex items-center">
       <span class="ana-link-icon" aria-hidden="true">
-        <svg width="23" height="23" viewBox="0 0 24 24" fill="none">
-          <path d="M21 3 10.6 13.4M21 3l-6.6 18-3.8-7.6L3 9.6 21 3Z" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
+        <img src="{{ "images/icons/ana-pay-logo.png" | relURL }}" width="36" height="36" alt="" />
       </span>
       <div class="ana-link-copy">
         <h3 class="font-medium">{{ .title }}</h3>

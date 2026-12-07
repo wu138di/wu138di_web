@@ -237,12 +237,11 @@ footer a:hover {
   flex: 0 0 40px;
   height: 40px;
   border-radius: 11px;
-  color: #f5faff;
-  background: linear-gradient(155deg,#5a8ec9,#305997);
+  background: #fff;
   border: 1px solid #c9e6ffbd;
-  box-shadow: inset 0 1px 2px #ecf7ff8c, inset 0 -4px 8px #153b7260;
+  box-shadow: 0 2px 8px #142d6870;
 }
-.ana-link-icon svg { position: relative; z-index: 1; }
+.ana-link-icon img { display: block; width: 36px; height: 36px; max-width: 100%; object-fit: contain; }
 .ana-link-icon::after {
   content: "";
   position: absolute;
@@ -252,6 +251,7 @@ footer a:hover {
   transform: translateX(-120%) skewX(-20deg);
   opacity: 0;
   animation: ana-logo-shine 4.4s ease-in-out infinite;
+  z-index: 1;
   pointer-events: none;
 }
 @keyframes ana-logo-shine {
@@ -265,6 +265,15 @@ footer a:hover {
   padding: 6px 8px; color: #f4f7ff; border: 1px solid #dceaff77;
   border-radius: 9px; background: #d6e3ff22; font-size: .76rem; font-weight: 710;
 }
+.home-update-latest {
+  margin: 12px 0 8px;
+  padding: 10px 12px;
+  border: 1px solid #c2dbff70;
+  border-radius: 10px;
+  background: #263454df;
+}
+.home-update-latest h3 { color: #dbeaff; font-weight: 750; }
+.home-update-latest p { margin-top: 3px; color: #fff8fc; }
 @media (max-width: 335px) {
   .homepage-links .link-card--ana { gap: 8px; }
   .ana-link-cta { padding-inline: 6px; font-size: .68rem; }
